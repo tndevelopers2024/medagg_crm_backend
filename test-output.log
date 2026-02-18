@@ -1,0 +1,23 @@
+🧪 Testing Call Recording Upload...
+
+Step 1: Logging in as caller...
+✅ Login successful
+
+Step 2: Fetching pending tasks...
+Task object: {
+  "taskId": "696f4bf8854991bc30d11af2",
+  "leadId": "696f27f0d48339033f9cad50",
+  "phoneNumber": "+917177392240",
+  "status": "sent",
+  "createdAt": "2026-01-20T09:33:44.683Z",
+  "sentAt": "2026-01-20T09:33:44.737Z"
+}
+✅ Found task: 696f4bf8854991bc30d11af2 for lead 696f27f0d48339033f9cad50
+
+Step 3: Creating test audio file...
+✅ Created test file: /Users/arundurai/Public/Prasanna Works/medagg/backend/test-files/test-recording.mp4
+
+Step 4: Uploading recording...
+❌ Test failed: { error: 'Failed to upload recording', details: 'path is not defined' }
+Status: 500
+Data: { error: 'Failed to upload recording', details: 'path is not defined' }
